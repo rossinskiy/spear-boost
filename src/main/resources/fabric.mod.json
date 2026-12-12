@@ -8,6 +8,7 @@
     "tsar"
   ],
   "license": "MIT",
+  "icon": "assets/spearboost/icon.png",
   "environment": "*",
   "mixins": [
     "spearboost.mixins.json"
